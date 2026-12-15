@@ -43,7 +43,7 @@ anchor-spl = { version = "=1.2.2", default-features = false, features = [
     "memo",
     "solana-v4",
 ] }
-uint = { git = "https://github.com/raydium-io/parity-common", package = "uint" }
+uint = { git = "https://github.com/raydium-io/parity-common", rev = "43a0303b9c2a23a00508816bd6d5a2e9381f143c", package = "uint" }
 bytemuck = { version = "1.19.0", features = ["derive", "min_const_generics"] }
 arrayref = { version = "0.3.6" }
 solana-security-txt = "1.1.1"
